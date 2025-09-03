@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Inspiration - Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Daily Inspiration</h1>
+            <p>Discover quotes that spark creativity and motivation</p>
+        </header>
+
+        <main>
+            <!-- Quote Display Card -->
+            <div class="quote-card" id="quoteCard">
+                <div class="quote-content">
+                    <blockquote id="quoteText">
+                        Click "New Quote" to get inspired!
+                    </blockquote>
+                    <cite id="quoteAuthor"></cite>
+                </div>
+                <div class="quote-actions">
+                    <button id="newQuoteBtn" class="btn btn-primary">
+                        🎲 New Quote
+                    </button>
+                    <button id="favoriteBtn" class="btn btn-secondary" disabled>
+                        ❤️ Add to Favorites
+                    </button>
+                </div>
+            </div>
+
+            <!-- Loading State -->
+            <div class="loading" id="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Getting your inspiration...</p>
+            </div>
+
+            <!-- Error State -->
+            <div class="error" id="error" style="display: none;">
+                <p>Oops! Something went wrong. Please try again.</p>
+                <button id="retryBtn" class="btn btn-primary">Try Again</button>
+            </div>
+        </main>
+
+        <!-- Favorites Section -->
+        <section class="favorites-section">
+            <div class="favorites-header" id="favoritesHeader">
+                <h2>💝 Your Favorites <span id="favoritesCount">(0)</span></h2>
+                <button id="toggleFavorites" class="btn btn-outline">Show Favorites</button>
+            </div>
+            
+            <div class="favorites-list" id="favoritesList" style="display: none;">
+                <div id="favoritesContainer">
+                    <p class="empty-favorites">No favorites yet. Find a quote you love and add it to your collection!</p>
+                </div>
+                <button id="clearFavorites" class="btn btn-danger" style="display: none;">
+                    Clear All Favorites
+                </button>
+            </div>
+        </section>
+
+        <footer>
+            <p>Made with ❤️ for daily inspiration</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
